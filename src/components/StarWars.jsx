@@ -2,7 +2,6 @@ import React, { useEffect, useState } from "react";
 import { baseUrl } from "../utils/constants.jsx";
 
 const CACHE_KEY = "starwars_opening";
-
 const CACHE_TIME = 1000 * 60 * 60 * 24;
 
 const StarWars = () => {
